@@ -1,0 +1,22 @@
+ENSAIO LIVE — PROTÓTIPO 0.1
+
+O QUE ESTA VERSÃO FAZ
+- Mostra a interface inicial do ENSAIO LIVE.
+- Permite preencher nome da banda e nome do ensaio.
+- Gera um código demonstrativo local e tenta copiá-lo.
+- Inclui arquivos básicos para instalação como PWA quando publicado em HTTPS.
+
+O QUE AINDA NÃO FAZ
+- Não cria salas online reais.
+- Não conecta outros músicos.
+- Não transmite áudio/vídeo.
+- Não grava ensaios.
+- Não possui cadastro, servidor ou pagamentos.
+
+COMO PUBLICAR
+Publique o conteúdo desta pasta em um serviço de hospedagem estática com HTTPS.
+Depois abra o endereço no Chrome Android e use o menu ⋮ > Instalar app
+(ou "Adicionar à tela inicial", conforme a versão do Chrome).
+
+PRÓXIMA FASE
+Adicionar backend, autenticação, salas reais e depois o motor de áudio de baixa latência.

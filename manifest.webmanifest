@@ -1,0 +1,9 @@
+{
+  "name": "ENSAIO LIVE",
+  "short_name": "Ensaio Live",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c1220",
+  "theme_color": "#101522",
+  "description": "Salas virtuais para ensaios musicais."
+}

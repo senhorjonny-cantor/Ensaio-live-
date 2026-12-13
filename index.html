@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="ENSAIO LIVE — sua banda, seu estúdio, em qualquer lugar.">
+  <title>ENSAIO LIVE</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div><div class="brand">ENSAIO <span>LIVE</span></div><small>SUA BANDA. SEU ESTÚDIO. EM QUALQUER LUGAR.</small></div>
+    <span class="status"><i></i> DEMO</span>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">ESTÚDIO VIRTUAL</p>
+      <h1>O próximo ensaio<br>começa aqui.</h1>
+      <p class="muted">Crie uma sala e reúna seus músicos, onde quer que estejam.</p>
+    </section>
+
+    <section class="panel">
+      <label for="bandName">Nome da banda</label>
+      <input id="bandName" value="TRIVOLT" maxlength="32">
+      <label for="roomName">Nome do ensaio</label>
+      <input id="roomName" value="Ensaio de hoje" maxlength="48">
+      <button id="createRoom" class="primary">＋ Criar sala de ensaio</button>
+      <div id="roomResult" class="room-result hidden" aria-live="polite">
+        <div class="room-head"><div><small>SALA CRIADA</small><h2 id="roomTitle">TRIVOLT</h2></div><span class="pill">PRIVADA</span></div>
+        <p class="muted">Compartilhe este código com os músicos:</p>
+        <div class="invite"><strong id="inviteCode">TRI-0000</strong><button id="copyCode" class="secondary">Copiar</button></div>
+        <p id="copyMessage" class="tiny" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><div><p class="eyebrow">FORMAÇÃO</p><h2>Integrantes</h2></div><span class="pill">ATÉ 4</span></div>
+      <div class="members">
+        <div class="member"><b>🎤</b><span>Vocal</span><small>Integrante 1</small></div>
+        <div class="member"><b>🎸</b><span>Guitarra</span><small>Integrante 2</small></div>
+        <div class="member"><b>🎸</b><span>Baixo</span><small>Integrante 3</small></div>
+        <div class="member"><b>🥁</b><span>Bateria</span><small>Integrante 4</small></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-title"><div><p class="eyebrow">PRÓXIMOS RECURSOS</p><h2>Estúdio</h2></div></div>
+      <div class="feature"><span>🎚️</span><div><b>Áudio em tempo real</b><small>Motor de baixa latência — próxima fase</small></div><em>EM BREVE</em></div>
+      <div class="feature"><span>⏺️</span><div><b>Gravação do ensaio</b><small>Registro e reprodução — próxima fase</small></div><em>EM BREVE</em></div>
+      <div class="feature"><span>🎼</span><div><b>Repertório e metrônomo</b><small>Organização das músicas — próxima fase</small></div><em>EM BREVE</em></div>
+    </section>
+    <p class="notice">Esta é uma versão demonstrativa: cria uma sala local neste aparelho, mas ainda não conecta músicos nem transmite áudio pela internet.</p>
+  </main>
+  <footer>ENSAIO LIVE <span>•</span> PROTÓTIPO 0.1</footer>
+  <script src="app.js"></script>
+</body>
+</html>
